@@ -1,0 +1,9 @@
+name,dataset,description,category,frequency,coverage_note,sparse,status,source
+close,price,,price,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+returns,price,,price,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+volume,volume,,volume,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+adv20,volume,,volume,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+sector,group,,group,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+industry,group,,group,,,unknown,UNVERIFIED,skill quick reference (unconfirmed)
+nws12_afterhsz_sl,news,Researcher-reported. Meaning NOT verified - do not infer from the name. Confirm in the data catalogue.,news,,Check coverage and update frequency,unknown,UNVERIFIED,researcher-reported
+scl12_buzz,sentiment,Researcher-reported. Meaning NOT verified - do not infer from the name. Confirm in the data catalogue.,sentiment,,Check coverage and update frequency,unknown,UNVERIFIED,researcher-reported
